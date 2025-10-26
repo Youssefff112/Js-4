@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Login System</title>
+</head>
+<body>
+    <!-- Sign Up Page -->
+    <div id="signupPage" class="auth-page">
+        <div class="container my-5 text-center">
+            <div class="group m-auto w-75 p-5">
+                <h1>Smart Login System</h1>
+                <h3 class="text-white mb-4">Create Your Account</h3>
+
+                <input id="signupName" class="form-control my-3" placeholder="Enter your name" type="text">
+                <input id="signupEmail" class="form-control my-3" placeholder="Enter your email" type="email">
+                <input id="signupPassword" class="form-control my-3" placeholder="Enter password" type="password">
+
+                <div id="signupAlert" class="alert d-none my-3"></div>
+
+                <button id="signupBtn" class="btn btn-outline-info w-100 my-3">Sign Up</button>
+                <p class="text-white">Already have an account? <a href="#" id="toSignin" class="text-info">Sign In</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign In Page -->
+    <div id="signinPage" class="auth-page d-none">
+        <div class="container my-5 text-center">
+            <div class="group m-auto w-75 p-5">
+                <h1>Smart Login System</h1>
+                <h3 class="text-white mb-4">Sign In to Your Account</h3>
+
+                <input id="signinEmail" class="form-control my-3" placeholder="Enter your email" type="email">
+                <input id="signinPassword" class="form-control my-3" placeholder="Enter password" type="password">
+
+                <div id="signinAlert" class="alert d-none my-3"></div>
+
+                <button id="signinBtn" class="btn btn-outline-info w-100 my-3">Sign In</button>
+                <p class="text-white">Don't have an account? <a href="#" id="toSignup" class="text-info">Create one</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Home Page -->
+    <div id="homePage" class="d-none">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <span class="navbar-brand">Smart Login System</span>
+                <button id="logoutBtn" class="btn btn-outline-danger">Log Out</button>
+            </div>
+        </nav>
+        <div id="home" class="container d-flex align-items-center justify-content-center">
+            <div class="text-center">
+                <h1 class="mb-4">Welcome</h1>
+                <h2 class="text-info" id="userWelcome"></h2>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
